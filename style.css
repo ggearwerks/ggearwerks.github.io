@@ -53,3 +53,23 @@ text-decoration: none; font-weight: bold;
 .btn:hover { filter: brightness(1.15); }
 footer { margin-top: auto; padding: 30px 20px; text-align: center; color: #8a8470; font-size: 0.9em; }
 
+
+/* Added: top bar, pictures, galleries */
+nav { flex-wrap: wrap; align-items: center; gap: 10px 26px; }
+nav .brand { display: flex; align-items: center; gap: 10px; color: #f1d48a; font-size: 1.1em; }
+nav .brand img { border-radius: 8px; }
+nav a[aria-current="page"] { color: #9fc25a; border-bottom: 2px solid #9fc25a; }
+header h1 { font-size: clamp(2.2em, 8vw, 3em); }
+main.wide { max-width: 1100px; }
+.card p + p { margin-top: 12px; }
+.card h2 + .shots, .card p + .shots { margin-top: 16px; }
+.feature { display: flex; flex-wrap: wrap; gap: 28px; align-items: center; }
+.feature .logo { flex: 1 1 240px; max-width: 100%; width: 0; height: auto; border-radius: 12px; }
+.feature div { flex: 1 1 260px; }
+.feature .pill { display: inline-block; margin-top: 14px; }
+.shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 210px)); justify-content: center; gap: 18px; }
+.shots img { width: 100%; height: auto; display: block; border-radius: 10px; border: 1px solid #6b5a2e; transition: transform 0.15s; }
+.shots a:hover img { transform: scale(1.03); }
+figcaption { margin-top: 8px; font-size: 0.9em; text-align: center; color: #b9b29a; }
+.pill { display: inline-block; margin: 14px 6px 0 0; }
+footer a { color: #b9b29a; }
