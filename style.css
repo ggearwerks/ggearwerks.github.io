@@ -1,4 +1,4 @@
-```css
+
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body {
 min-height: 100vh;
@@ -53,4 +53,4 @@ text-decoration: none; font-weight: bold;
 }
 .btn:hover { filter: brightness(1.15); }
 footer { margin-top: auto; padding: 30px 20px; text-align: center; color: #8a8470; font-size: 0.9em; }
-```
+
